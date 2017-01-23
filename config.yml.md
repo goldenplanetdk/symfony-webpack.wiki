@@ -1,0 +1,68 @@
+```yml
+golden_planet_webpack:
+
+    # this configures providers which gives all entry points
+    # you can create your own type if you need to provide entry points in any other way
+    asset_providers:    # if you overwrite this, be sure to explicitly provide default configuration if needed
+        -
+            type:     twig_bundles  # analyses twig templates inside given bundles
+            resource: [ApplicationBundle] # leave empty for all the bundles (including vendor)
+        -
+            type:     twig_directory # analyses twig templates inside given directory
+            resource: %kernel.root_dir%/Resources/views
+
+    twig:
+        suppress_errors:      true              # whether files not found or twig parse errors should be ignored
+                                                # defaults to true in dev environment
+                                                # defaults to "ignore_unkwowns" in prod - this option ignores
+                                                #     unknown functions etc., but fails on syntax errors
+                                                # set to false to always fail on any twig error
+
+    config:
+        path:                 '%kernel.root_dir%/config/webpack.config.js'
+        parameters:           []        # additional parameters passed to webpack config file
+                                        # for example, set dev_server_public_path and public_path to overwrite
+                                            # http://localhost:8080/compiled/ and /compiled/
+                                            # see inside your webpack.config.js for more info
+
+    aliases:                            # allows to set aliases inside require() in your JS files
+
+        register_bundles:               # defaults to all bundles
+            - ApplicationBundle
+            - AnyOtherBundle
+
+        path_in_bundle:       /Resources/assets     # this means that require('@acme_hello/a.js')
+                                                    # will include something like
+                                                    # src/Acme/Bundles/AcmeHelloBundle/Resources/assets/a.js
+                                                    # see "Aliases" for more information
+
+        additional:           []            # provide any other aliases, prefix (@) is always added automatically
+
+    bin:
+
+        webpack:
+            executable: # how maba:webpack:compile executes webpack
+                        # should be array, for example [webpack]
+                - node
+                - node_modules/webpack/bin/webpack.js
+            tty_prefix: []              # prefix for command, only in TTY mode
+            arguments:            []    # additional parameters to pass to webpack
+                                        # --config with configuration path is always passed
+
+        dev_server:
+            executable: # how maba:webpack:dev-server executes webpack-dev-server
+                - node
+                - node_modules/webpack-dev-server/bin/webpack-dev-server.js
+            tty_prefix: # prefix for command, only in TTY mode. Set to [] to disable dashboard
+                - node
+                - node_modules/webpack-dashboard/bin/webpack-dashboard.js
+                - "--"
+            arguments:  # additional parameters to pass to webpack-dev-server; these are default ones
+                - --hot
+                - --history-api-fallback
+                - --inline
+
+        disable_tty: false      # disables TTY setting. Defaults to false in dev environment, true in others.
+                                # TTY is needed to run dashboard and/or to display colors, but does not work
+                                # in some environments like AWS
+```
