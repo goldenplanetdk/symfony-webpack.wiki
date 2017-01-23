@@ -1,4 +1,4 @@
-Loading CSS with stylesheets
+Loading CSS with an external stylesheet url
 ----
 
 By default, CSS is loaded and applied from inside your javascript code. There are no additional requests to the server,
