@@ -7,7 +7,12 @@ Options for the `webpack-dev-server` should be added into webpack config under `
 
 By default, assets in development environment are pointed to `http://localhost:8080/compiled/*`.
 
-```yml
+Configuration
+---
+
+This should be added to the webpack config that is returned in `symfony-webpack.config.js`
+
+```js
 module.exports = function makeWebpackConfig(symfonyConfig) {
     
     return {
