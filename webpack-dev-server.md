@@ -1,6 +1,3 @@
-webpack-dev-server
----
-
 In development environment the [webpack-dev-server](https://webpack.github.io/docs/webpack-dev-server.html) is used to serve and regenerate assets when they are changed. 
 It is restarted whenever one of the monitored `twig` template is changed and/or when webpack configuration is changed.
 
