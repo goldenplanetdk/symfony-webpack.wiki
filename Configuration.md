@@ -10,3 +10,5 @@ There are several examples of configurations available. They apply to both `webp
 The most simple one, that is created with `webpack:setup` command, works with images, `css`, `less`, `sass`, `ts`, `jsx`, `tsx` files out-of-the-box.
 
 `symfony-webpack.config.js` must export a function with a single argument `symfonyConfig` (see examples) and should return a valid webpack config.
+
+[Configuration for `webpack-dev-server`](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dev-server) should be also exported.
