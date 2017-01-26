@@ -18,7 +18,7 @@ Table of Contents
 ---
 Advanced usage docs:
 - [Increasing memory for node.js](https://github.com/goldenplanetdk/symfony-webpack/wiki/Increasing-memory-for-node.js)
-- [Webpack Dashboard](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dashboard)
+- [Dashboard Plugin](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dashboard)
 - [Test coverage for this repo](https://github.com/goldenplanetdk/symfony-webpack/wiki/Repository-test-coverage)
 
 Introduction
