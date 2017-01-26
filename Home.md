@@ -15,6 +15,7 @@ Table of Contents
   - [Aliases](https://github.com/goldenplanetdk/symfony-webpack/wiki/Aliases)
 - [Stylesheets](https://github.com/goldenplanetdk/symfony-webpack/wiki/Stylesheets)
 
+---
 Advanced
 - [webpack-dashboard](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dashboard)
 - [Increasing memory for node.js](https://github.com/goldenplanetdk/symfony-webpack/wiki/Increasing-memory-for-node.js)
