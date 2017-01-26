@@ -10,8 +10,15 @@ Table of Contents
 - [Webpack](#webpack)
 - [Integration details](https://github.com/goldenplanetdk/symfony-webpack/wiki/Integration-details)
 - [Configuration](https://github.com/goldenplanetdk/symfony-webpack/wiki/Configuration)
-- [Aliases](https://github.com/goldenplanetdk/symfony-webpack/wiki/Aliases)
+  - [config.yml](https://github.com/goldenplanetdk/symfony-webpack/wiki/config.yml)
+  - [webpack-dev-server](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dev-server)
+  - [Aliases](https://github.com/goldenplanetdk/symfony-webpack/wiki/Aliases)
 - [Stylesheets](https://github.com/goldenplanetdk/symfony-webpack/wiki/Stylesheets)
+
+Advanced
+- [webpack-dashboard](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dashboard)
+- [Increasing memory for node.js](https://github.com/goldenplanetdk/symfony-webpack/wiki/Increasing-memory-for-node.js)
+- [Test coverage for this repo](https://github.com/goldenplanetdk/symfony-webpack/wiki/Repository-test-coverage)
 
 Introduction
 ============
