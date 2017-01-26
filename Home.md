@@ -16,10 +16,13 @@ Table of Contents
 - [Stylesheets](https://github.com/goldenplanetdk/symfony-webpack/wiki/Stylesheets)
 
 ---
+
 Advanced usage docs:
 - [Dashboard Plugin](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dashboard)
 - [Increasing memory for node.js](https://github.com/goldenplanetdk/symfony-webpack/wiki/Increasing-memory-for-node.js)
 - [Test coverage for this repo](https://github.com/goldenplanetdk/symfony-webpack/wiki/Repository-test-coverage)
+
+---
 
 Introduction
 ============
