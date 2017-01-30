@@ -3,10 +3,6 @@ config.yml
 
 [Example](https://github.com/goldenplanetdk/symfony-webpack/wiki/config.yml)
 
-webpack-dev-server
----
-
-[Configuration example](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dev-server)
 
 symfony-webpack.config.js
 ---
@@ -16,5 +12,8 @@ The most simple one, that is created with `webpack:setup` command, works with im
 
 `symfony-webpack.config.js` must export a function with a single argument `symfonyConfig` (see examples) and should return a valid webpack config.
 
-[Configuration for `webpack-dev-server`](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dev-server) should be also exported.
 
+webpack-dev-server
+---
+
+[Configuration for `webpack-dev-server`](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dev-server) should be also exported.
