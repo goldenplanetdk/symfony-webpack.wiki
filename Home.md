@@ -7,7 +7,7 @@ Originally this project was started as a fork of [mariusbalcytis/webpack-bundle]
 ---
 
 Table of Contents
----
+===
 
 - [Introduction](#introduction)
 - [Webpack](#webpack)
