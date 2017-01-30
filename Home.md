@@ -36,14 +36,20 @@ Both [webpack v1.x](https://webpack.github.io/) and [v2.x](https://webpack.js.or
 Amount of required parameters in Symfony `app/config` is minimized to avoid any issues and give you freedom in the main `webpack.config.js`.
 
 Documentation conventions
+===
+
+config.yml
 ---
 
 In most cases Symfony app configuration is written in `yaml` format hence we reference it simply as `config.yml`.  
 
-To distinguish the ordinary `webpack.config.js` that is described in webpack documentation from the one that expects a special `symfonyConfig` object we refer to this script as `symfony-webpack.config.js`.  
+symfony-webpack.config.js
+---
+
+To distinguish the standard `webpack.config.js`, that is described in webpack documentation, from the one that expects a special `symfonyConfig` object we refer to this script as `symfony-webpack.config.js`.  
 
 Webpack
-----
+===
 
 Webpack raised the bar for web performance and developer experience with one tool. It comprises a module bundler (e.g. CommonJS / AMD / ES6 imports) and a task runner (e.g. Grunt, Gulp, Broccoli).
 
