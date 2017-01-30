@@ -11,9 +11,7 @@ Table of Contents
 - [Webpack](#webpack)
 - [Integration details](https://github.com/goldenplanetdk/symfony-webpack/wiki/Integration-details)
 - [Configuration](https://github.com/goldenplanetdk/symfony-webpack/wiki/Configuration)
-  - [config.yml](https://github.com/goldenplanetdk/symfony-webpack/wiki/config.yml)
-  - [webpack-dev-server](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dev-server)
-  - [Aliases](https://github.com/goldenplanetdk/symfony-webpack/wiki/Aliases)
+- [Aliases](https://github.com/goldenplanetdk/symfony-webpack/wiki/Aliases)
 - [Stylesheets](https://github.com/goldenplanetdk/symfony-webpack/wiki/Stylesheets)
 - [Glossary](https://github.com/goldenplanetdk/symfony-webpack/wiki/Glossary)
 
