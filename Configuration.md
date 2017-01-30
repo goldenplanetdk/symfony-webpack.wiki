@@ -16,4 +16,4 @@ The most simple one, that is created with `webpack:setup` command, works with im
 webpack-dev-server
 ---
 
-[Configuration for `webpack-dev-server`](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dev-server) should be also exported.
+[Configuration for `webpack-dev-server`](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dev-server) should be also exported in `symfony-webpack.config.js`.
