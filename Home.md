@@ -8,7 +8,6 @@ Table of Contents
 ---
 
 - [Introduction](#introduction)
-- [Documentation conventions](#documentation-conventions)
 - [Webpack](#webpack)
 - [Integration details](https://github.com/goldenplanetdk/symfony-webpack/wiki/Integration-details)
 - [Configuration](https://github.com/goldenplanetdk/symfony-webpack/wiki/Configuration)
@@ -16,6 +15,7 @@ Table of Contents
   - [webpack-dev-server](https://github.com/goldenplanetdk/symfony-webpack/wiki/webpack-dev-server)
   - [Aliases](https://github.com/goldenplanetdk/symfony-webpack/wiki/Aliases)
 - [Stylesheets](https://github.com/goldenplanetdk/symfony-webpack/wiki/Stylesheets)
+- [Glossary](https://github.com/goldenplanetdk/symfony-webpack/wiki/Glossary)
 
 ---
 
@@ -34,19 +34,6 @@ This Symfony bundle integrates webpack into a [Symfony](http://symfony.com/) pro
 Both [webpack v1.x](https://webpack.github.io/) and [v2.x](https://webpack.js.org/) are supported. 
 
 Amount of required parameters in Symfony `app/config` is minimized to avoid any issues and give you freedom in the main `webpack.config.js`.
-
-Documentation conventions
-===
-
-config.yml
----
-
-In most cases Symfony app configuration is written in `yaml` format hence we reference it simply as `config.yml`.  
-
-symfony-webpack.config.js
----
-
-To distinguish the standard `webpack.config.js`, that is described in webpack documentation, from the one that expects a special `symfonyConfig` object we refer to this script as `symfony-webpack.config.js`.  
 
 Webpack
 ===
