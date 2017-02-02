@@ -35,7 +35,7 @@ golden_planet_webpack:
             - ApplicationBundle
             - AnyOtherBundle
 
-        path_in_bundle:       /Resources/assets     # this means that require('@acme_hello/a.js')
+        path_in_bundle:       /Resources/assets     # this means that require('@acmeHello/a.js')
                                                     # will include something like
                                                     # src/Acme/Bundles/AcmeHelloBundle/Resources/assets/a.js
                                                     # see "Aliases" for more information
