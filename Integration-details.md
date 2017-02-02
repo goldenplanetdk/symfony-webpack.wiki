@@ -4,7 +4,7 @@ Provide the minimal required config to this bundle, read [the official documenta
 Here's a list of what this bundle does for you:
 
 - scans specified (or all) Symfony Bundle's twig files to find all webpack entry points.
-- appends a hash of the asset's full path to the file name, that is useful for entry points with same file names (e.g. multiple main.js), thus there's no need to specify a specific file name for the output (unlike Assetic)
+- appends a hash of the asset's full path to the file name. That is useful for entry points with same file names (e.g. multiple main.js), thus there's no need to specify a specific file name for the output (unlike Assetic)
 - runs `webpack` to build assets for production or restarts `webpack-dev-server` (that is used for development environment) with updated entry points
 - supports hash string in file names for cache busting by using data provided from [assets-webpack-plugin](https://github.com/sporto/assets-webpack-plugin).
 
