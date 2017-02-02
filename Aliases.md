@@ -11,15 +11,16 @@ Default aliases:
       (notice the difference in the first lowercase character)
     - *Not implemented yet: `@acmeSuperCustom` may point to any dir under `Resources` e.g. `@AcmeSuperBundle/Resources/public/scripts/shared/modules`*
 
-*Not implmented yet:*
-Additional aliases can be created for other dirs in `Resources`, e.g. `/scripts`, `/public/fonts`, `/public/images`, `/public/styles`. 
+Additional aliases can be created for other dirs in `Resources`, e.g. `/scripts`, `/public/fonts`, `/public/images`, `/public/styles`. (*Not implmented yet:*)
+
 The default `assets` dir can be changed too. Example:
 
 ```yml
 webpack:
     aliases:
         bundle_default: scripts       # @acmeSuper will point to @AcmeSuperBundle/Resources/scripts`
-        bundle_resources:
+
+        bundle_additional: # Not implemented yet
             fonts: public/fonts       # @acmeSuperFonts => @AcmeSuperBundle/Resources/public/fonts`
             images: public/images
             scripts: scripts
