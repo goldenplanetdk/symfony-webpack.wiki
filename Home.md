@@ -35,6 +35,8 @@ Both [webpack v1.x](https://webpack.github.io/) and [v2.x](https://webpack.js.or
 
 Amount of required parameters in Symfony `app/config` is minimized to avoid any issues and give you freedom in the main `webpack.config.js`.
 
+Additionally Symfony apps with non-standard directory structures or apps that have multiple kernels are supported.
+
 Webpack
 ===
 
