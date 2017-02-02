@@ -8,7 +8,7 @@ but if you want to load CSS instantly from `<link>` tag, enable `ExtractTextPlug
 golden_planet_webpack:
     config:
         parameters:
-            extract_css: true
+            extractCss: true
 ```
 
 This is also required if you want to include `css`/`less`/`sass` files directly by `webpack_asset` function.
