@@ -69,4 +69,9 @@ golden_planet_webpack:
         disable_tty: false      # disables TTY setting. Defaults to false in dev environment, true in others.
                                 # TTY is needed to run dashboard and/or to display colors, but does not work
                                 # in some environments like AWS
+
+    working_dir: '%dir.repo%'         # this advanced option is useful for Symfony apps that are 
+                                      # located in a descendant directory e.g. repo/core/symfony/app
+    cache_dir: '%dir.user.app%/cache' # this advanced option is useful for Symfony apps that have
+                                      # multiple kernels, e.g. app/backend and app/frontend
 ```
