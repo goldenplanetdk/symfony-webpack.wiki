@@ -26,7 +26,7 @@ golden_planet_webpack:
                                         #   usually it is the "web" directory
                                         #   by default it's pointed to "%kernel.root_dir%/.."
                                         # - compiledDirName overrides the default "/compiled/" dir
-                                        # - the customDevServerHost can override the default localhost:8080
+                                        # - the devServerHost can override the default localhost:8080
                                         #   with an IP of the VM (where the app is actually running)
 
     aliases:                            # allows to set aliases inside require() in your JS files
