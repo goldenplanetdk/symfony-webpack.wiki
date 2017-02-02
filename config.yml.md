@@ -21,9 +21,11 @@ golden_planet_webpack:
     config:
         path:                 '%kernel.root_dir%/config/webpack.config.js'
         parameters:           []        # additional parameters passed to webpack config file
-                                        # for example, set dev_server_public_path and public_path to overwrite
-                                            # http://localhost:8080/compiled/ and /compiled/
-                                            # see inside your webpack.config.js for more info
+                                        # for example, set customDevServerHost to override localhost:8080
+                                        # e.g. with an IP of the VM where the app is running
+                                        # or change the default "/compiled/" dir for compiled assets
+                                        # by specifying compiledDirName
+                                        # see inside your symfony.webpack.config.js for more info
 
     aliases:                            # allows to set aliases inside require() in your JS files
 
