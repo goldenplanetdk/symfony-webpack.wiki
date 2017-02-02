@@ -7,7 +7,7 @@ composer install
 vendor/bin/codecept run
 ```
 
-Generate code coverage that is supported in PhpStorm and coveralls.io:
+Generate code coverage that is supported in **PhpStorm** and **coveralls.io**:
 
 ```shell
 vendor/bin/codecept run --coverage-xml
@@ -16,5 +16,5 @@ vendor/bin/codecept run --coverage-xml
 Run particular test in a particular suite:
 
 ```shell
-vendor/bin/codecept run functional CompileCest:getNoErrorIfAssetsAreDumped
+vendor/bin/codecept run functional CompileCest::getNoErrorIfAssetsAreDumped
 ```
