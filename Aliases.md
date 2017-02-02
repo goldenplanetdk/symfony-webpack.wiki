@@ -6,8 +6,9 @@ Default aliases:
 
 - `@root` points to `%kernel.root_dir%/..` (in a usual single-kernel environment it is the root of repository)
 - for a Symfony bundle the following aliases are registered:
-    - `@AcmeSuperBundle` points to the root of the bundle
+    - `@AcmeSuperBundle` or `@AcmeSuper` points to the root of the bundle
     - `@acmeSuper` points to `assets` dir under `Resources`, i.e. `@AcmeSuperBundle/Resources/assets`
+      (notice the difference in the first lowercase character)
     - *Not implemented yet: `@acmeSuperCustom` may point to any dir under `Resources` e.g. `@AcmeSuperBundle/Resources/public/scripts/shared/modules`*
 
 *Not implmented yet:*
