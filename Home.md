@@ -2,7 +2,7 @@ Welcome to the **symfony-webpack-bundle** wiki!
 
 Here you can find more detailed info about integration of Webpack into a Symfony application and specific features of this bundle.
 
-Originally this project was started as a fork of [mariusbalcytis/webpack-bundle](https://github.com/mariusbalcytis/webpack-bundle). The author made amazing job and we would gladly contribute. Unfortunately some urgent changes was needed to the bundle and there was several days delay in response so we had to start a separate repo.
+Originally this project was started as a fork of [mariusbalcytis/webpack-bundle](https://github.com/mariusbalcytis/webpack-bundle). The author made an amazing job and we would gladly contribute. Unfortunately some urgent changes was needed to the bundle and there was several days delay in response so we had to start a separate repo.
 
 ---
 
