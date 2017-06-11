@@ -24,7 +24,7 @@ golden_planet_webpack:
                                         # - outputPath is an absolute path to the publicly available assets
                                         #   usually it is the "web" directory
                                         #   by default it's pointed to "%kernel.root_dir%/.."
-                                        # - compiledDirName overrides the default "/compiled/" dir
+                                        # - publicCompiled overrides the default "/compiled/" dir
                                         # - the devServerHost can override the default localhost:8080
                                         #   with an IP of the VM (where the app is actually running)
 
