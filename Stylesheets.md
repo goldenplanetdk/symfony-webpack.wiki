@@ -47,7 +47,7 @@ To avoid setting CSS URL to a temporary variable, you can use `webpack_styleshee
 You can provide more than one input file in this tag - they will not be merged together,
 the code inside the tag will just be repeated with every generated asset.
 
-There is also `webpack_javascripts` tag (use it only for javascript content) and 
+There is also `webpack js` tag (use it only for javascript content) and 
 `webpack_assets` tag (type is guessed for each asset, so might be used for images).
 
 Keep in mind that you must provide hard-coded asset paths here, same as in `webpack_asset`
