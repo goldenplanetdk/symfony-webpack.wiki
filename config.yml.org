@@ -1,17 +1,16 @@
 ```yml
 golden_planet_webpack:
 
-    # this configures providers which gives all entry points
-    # you can create your own type if you need to provide entry points in any other way
-    asset_providers:    # if you overwrite this, be sure to explicitly provide default configuration if needed
-        -
-            type:     twig_bundles  # analyses twig templates inside given bundles
-            resource: [ApplicationBundle] # leave empty for all the bundles (including vendor)
-        -
-            type:     twig_directory # analyses twig templates inside given directory
-            resource: %kernel.root_dir%/Resources/views
+    # analyses twig templates inside given bundles to find entry points
+    # leave empty to parse twig templates in all bundles (including vendor)
+    enabled_bundles:
+        - BackendBundle
+        - FrontendBundle
 
     twig:
+        additional_directories:
+            - %kernel.root_dir%/Resources/partials
+
         suppress_errors:      true              # whether files not found or twig parse errors should be ignored
                                                 # defaults to true in dev environment
                                                 # defaults to "ignore_unkwowns" in prod - this option ignores
