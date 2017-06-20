@@ -32,6 +32,6 @@ Eventually it is converted to the `webpack_manifest.php` file
 
 This file contains mappings to the compiled files
 
-### Predictable long term caching with `NamedChunksPlugin`
+### Predictable long term caching with `NamedChunksPlugin` and `NamedModulesPlugin`
 
 https://medium.com/webpack/predictable-long-term-caching-with-webpack-d3eee1d3fa31
