@@ -7,7 +7,7 @@ What exactly happens when the `app/console webpack:[compile|watch|devserver]` co
 
   Eventually that file will be excecuted with `webpack`. 
 
-  It `require`s `webpack.symfony.config.js` and provides the collected data in the `options` object:
+  It `require`s the `webpack.symfony.config.js` and provides the collected data in the `options` object:
     - aliases
     - entry points
     - commons chunk(s)
