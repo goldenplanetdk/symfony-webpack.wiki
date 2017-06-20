@@ -12,7 +12,7 @@ What exactly happens when the `app/console webpack:[compile|watch|devserver]` co
     - entry points
     - commons chunk(s)
 
-  The `WebpackConfigModel` has a `cacheContext` property which will contain modification time and an array of collected assets. It is used for caching purposes, to avoid restarting the webpack process
+  The `WebpackConfigModel` has a `cacheContext` property which will contain modification time and an array of collected assets. It is used for caching purposes, to make sure that the webpack process will be restarted only when a
 
 - The `twig` files are parsed with the registered `WebpackTokenParser`
 
@@ -32,6 +32,6 @@ Eventually it is converted to the `webpack_manifest.php` file
 
 This file contains mappings to the compiled files
 
-### Predictable long term caching with Webpack
+### Predictable long term caching with `NamedChunksPlugin`
 
 https://medium.com/webpack/predictable-long-term-caching-with-webpack-d3eee1d3fa31
