@@ -1,6 +1,6 @@
-Here we'll discuss what exactly happens when the `app/console webpack:[compile|watch|devserver]` command is called.
-
 ### Asset collection
+
+What exactly happens when the `app/console webpack:[compile|watch|devserver]` command is called:
 
 - Existing `webpack_manifest.json` file (left from previous compilation) is removed
 - Collect all data for the main `webpack.config.js` with `WebpackConfigManager->collectAndDump()` and create that file in `app/cache` directory.
