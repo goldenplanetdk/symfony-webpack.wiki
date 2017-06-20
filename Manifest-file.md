@@ -3,7 +3,7 @@
 What exactly happens when the `app/console webpack:[compile|watch|devserver]` command is called:
 
 - Existing `webpack_manifest.json` file (left from previous compilation) is removed
-- Data for the main `webpack.config.js` is collected in `WebpackConfigManager->collectAndDump()` and then that file is saved in `app/cache` directory.
+- Data for the main `webpack.config.js` is collected in `WebpackConfigManager->collectAndDump()`. That file is then written to `app/cache` directory.
 
   Eventually that file will be excecuted with `webpack`. 
 
