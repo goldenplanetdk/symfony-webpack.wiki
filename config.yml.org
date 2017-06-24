@@ -51,7 +51,7 @@ golden_planet_webpack:
                             # --config with configuration path is always passed
 
         dev_server:
-            executable: # how maba:webpack:dev-server executes webpack-dev-server
+            executable: # how webpack:dev-server executes webpack-dev-server
                 - node
                 - node_modules/webpack-dev-server/bin/webpack-dev-server.js
             arguments:  # additional parameters to pass to webpack-dev-server; these are default ones
