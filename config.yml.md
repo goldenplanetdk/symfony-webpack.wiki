@@ -8,7 +8,6 @@ golden_planet_webpack:
     twig:
         additional_directories:
             - %kernel.root_dir%/Resources/partials
-
         suppress_errors:  true
 
     config:
