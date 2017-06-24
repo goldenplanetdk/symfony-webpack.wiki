@@ -98,6 +98,24 @@ How `webpack:compile` executes webpack. Should be an array e.g. `[webpack]`
 ### `bin.webpack.arguments`
 Additional parameters to pass to webpack `--config` with configuration path is always passed
 
+## `bin.dev_server`
+```
+    bin:
+        dev_server:
+            arguments:
+                - --hot                     # these are default options - leave them if needed
+                - --history-api-fallback
+                - --inline
+                - --host                    # let's add host option
+                - 0.0.0.0                   # each line is escaped, so option comes in it's own line
+                - --public                  # this is also needed from webpack-dev-server 2.4.3
+                - dev-server-host.dev:8080  # change to whatever host you are using
+    config:
+        parameters:                         # this is where the assets will be loaded from
+            dev_server_public_path: //dev-server-host.dev:8080/compiled/
+            dev_server: {}                  # any additional parameters to pass to `devServer` configuration
+```
+
 ### `bin.dev_server.executable`
 How `webpack:dev-server` executes `webpack-dev-server`
 
