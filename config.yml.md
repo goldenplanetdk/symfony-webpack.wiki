@@ -61,7 +61,7 @@ Example:
 ```
 
 # `twig`
-## `twig.suppress_errors`
+### `twig.suppress_errors`
 Whether files not found or twig parse errors should be ignored
 - defaults to `true` in dev environment
 - defaults to `ignore_unkwowns` in prod - this option ignores unknown functions etc., but fails on syntax errors
@@ -78,37 +78,37 @@ See the default `webpack.symfony.config.js` how they are used:
 # `aliases`
 This setting allows to set aliases inside require() in your JS files
 
-## `aliases.path_in_bundle`
+### `aliases.path_in_bundle`
 This means that `require('@acmeHello/a.js')` will include something like
 ```
 src/Acme/Bundles/AcmeHelloBundle/Resources/assets/a.js
 ```
 See [`aliases`](aliases) section for more information
 
-## `aliases.additional`
+### `aliases.additional`
 Provide any other aliases, prefix (@) is always added automatically
 
 # `bin`
-## `bin.working_directory`
+### `bin.working_directory`
 This advanced option is useful for Symfony apps that are located in a descendant directory e.g. `repo/core/symfony/app`
 
-## `bin.webpack.executable`
+### `bin.webpack.executable`
 How `webpack:compile` executes webpack. Should be an array e.g. `[webpack]`
 
-## `bin.webpack.arguments`
+### `bin.webpack.arguments`
 Additional parameters to pass to webpack `--config` with configuration path is always passed
 
-## `bin.dev_server.executable`
+### `bin.dev_server.executable`
 How `webpack:dev-server` executes `webpack-dev-server`
 
-## `bin.dev_server.arguments`
+### `bin.dev_server.arguments`
 Additional parameters to pass to webpack-dev-server; these are default ones
 
-## `bin.disable_tty`
+### `bin.disable_tty`
 Disables TTY setting. Defaults to false in dev environment, true in others. TTY is needed to run dashboard and/or to display colors, but does not work in some environments like AWS
 
 # `dashboard`
 Configuration for dashboard plugin - only works when TTY available
 
-## `dashboard.enabled`
+### `dashboard.enabled`
 `always` for both compile and dev-server, `false` to disable
