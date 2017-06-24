@@ -1,11 +1,11 @@
+# Defaults
+
 ```yml
 golden_planet_webpack:
 
     cache_dir: '%dir.user.app%/cache'
 
-    enabled_bundles:
-        - BackendBundle
-        - FrontendBundle
+    enabled_bundles: ~
 
     twig:
         additional_directories:
@@ -34,13 +34,9 @@ golden_planet_webpack:
                 - node
                 - node_modules/webpack-dev-server/bin/webpack-dev-server.js
             arguments:
-                - --hot                     # these are default options - leave them if needed
+                - --hot
                 - --history-api-fallback
                 - --inline
-                - --host                    # let's add host option
-                - 0.0.0.0                   # each line is escaped, so option comes in it's own line
-                - --public                  # this is also needed from webpack-dev-server 2.4.3
-                - dev-server-host.dev:8080  # change to whatever host you are using
 
         disable_tty: false
 
@@ -56,6 +52,13 @@ This advanced option is useful for Symfony apps that have multiple kernels, e.g.
 # `enabled_bundles`
 Analyses twig templates inside given bundles to find entry points
 Leave empty to parse twig templates in all bundles (including vendor)
+
+Example:
+```
+    enabled_bundles:
+        - BackendBundle
+        - FrontendBundle
+```
 
 # `twig`
 ## `twig.suppress_errors`
