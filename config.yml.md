@@ -120,6 +120,9 @@ Also, as `dev-server` listens only to `localhost` connections by default, add th
             dev_server_public_path: //dev-server-host.dev:8080/compiled/
             dev_server: {}                  # any additional parameters to pass to `devServer` configuration
 ```
+If you need to provide different port, be sure to put `--port` and the port itself into separate lines.
+
+When compiling assets with `webpack-dev-server`, `webpack-dashboard` is used for more user-friendly experience. You can disable it by setting `tty_prefix` option to `[]`. You can also remove `DashboardPlugin` in such case from `webpack.symfony.config.js`
 
 ### `bin.dev_server.executable`
 How `webpack:dev-server` executes `webpack-dev-server`
