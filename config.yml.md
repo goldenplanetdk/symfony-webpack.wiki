@@ -1,6 +1,8 @@
 ```yml
 golden_planet_webpack:
 
+    cache_dir: '%dir.user.app%/cache'
+
     enabled_bundles:
         - BackendBundle
         - FrontendBundle
@@ -35,13 +37,14 @@ golden_planet_webpack:
                 - --inline
         disable_tty: false
 
-    cache_dir: '%dir.user.app%/cache'
-
     dashboard:
         enabled: dev_server
         executable:
             - node_modules/.bin/webpack-dashboard
 ```
+
+# `cache_dir`
+This advanced option is useful for Symfony apps that have multiple kernels, e.g. `app/backend` and `app/frontend`
 
 # `enabled_bundles`
 Analyses twig templates inside given bundles to find entry points
@@ -93,9 +96,6 @@ Additional parameters to pass to webpack-dev-server; these are default ones
 
 ## `bin.disable_tty`
 Disables TTY setting. Defaults to false in dev environment, true in others. TTY is needed to run dashboard and/or to display colors, but does not work in some environments like AWS
-
-# `cache_dir`
-This advanced option is useful for Symfony apps that have multiple kernels, e.g. `app/backend` and `app/frontend`
 
 # `dashboard`
 Configuration for dashboard plugin - only works when TTY available
