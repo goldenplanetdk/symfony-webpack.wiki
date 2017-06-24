@@ -54,7 +54,7 @@ Analyses twig templates inside given bundles to find entry points
 Leave empty to parse twig templates in all bundles (including vendor)
 
 Example:
-```
+```yml
     enabled_bundles:
         - BackendBundle
         - FrontendBundle
@@ -99,7 +99,8 @@ How `webpack:compile` executes webpack. Should be an array e.g. `[webpack]`
 Additional parameters to pass to webpack `--config` with configuration path is always passed
 
 ## `bin.dev_server`
-```
+Example:
+```yml
     bin:
         dev_server:
             arguments:
