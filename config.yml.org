@@ -43,6 +43,9 @@ golden_planet_webpack:
 
     bin:
 
+        working_dir: '%dir.repo%' # this advanced option is useful for Symfony apps that are 
+                                  # located in a descendant directory e.g. repo/core/symfony/app
+
         webpack:
             executable: # how maba:webpack:compile executes webpack
                         # should be array, for example [webpack]
@@ -69,8 +72,11 @@ golden_planet_webpack:
                                 # TTY is needed to run dashboard and/or to display colors, but does not work
                                 # in some environments like AWS
 
-    working_dir: '%dir.repo%'         # this advanced option is useful for Symfony apps that are 
-                                      # located in a descendant directory e.g. repo/core/symfony/app
     cache_dir: '%dir.user.app%/cache' # this advanced option is useful for Symfony apps that have
                                       # multiple kernels, e.g. app/backend and app/frontend
+
+    dashboard:                  # configuration for dashboard plugin - only works when TTY available
+        enabled: dev_server     # `always` for both compile and dev-server, `false` to disable
+        executable:
+            - node_modules/.bin/webpack-dashboard
 ```
