@@ -99,7 +99,11 @@ How `webpack:compile` executes webpack. Should be an array e.g. `[webpack]`
 Additional parameters to pass to webpack `--config` with configuration path is always passed
 
 ## `bin.dev_server`
-Example:
+`app/console webpack:dev-server` runs `webpack-dev-server` as a separate process, it listens on `localhost:8080`. By default, assets in development environment are pointed to `//localhost:8080/compiled/*`
+
+If you run this command inside VM, docker container etc., configure `golden_planet_webpack.config.parameters.dev_server_public_path` to use correct host. 
+
+Also, as `dev-server` listens only to `localhost` connections by default, add this to configuration:
 ```yml
     bin:
         dev_server:
