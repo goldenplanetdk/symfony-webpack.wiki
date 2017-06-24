@@ -1,8 +1,6 @@
 ```yml
 golden_planet_webpack:
 
-    # analyses twig templates inside given bundles to find entry points
-    # leave empty to parse twig templates in all bundles (including vendor)
     enabled_bundles:
         - BackendBundle
         - FrontendBundle
@@ -11,31 +9,15 @@ golden_planet_webpack:
         additional_directories:
             - %kernel.root_dir%/Resources/partials
 
-        suppress_errors:  true  # whether files not found or twig parse errors should be ignored
-                                # defaults to true in dev environment
-                                # defaults to "ignore_unkwowns" in prod - this option ignores
-                                #     unknown functions etc., but fails on syntax errors
-                                # set to false to always fail on any twig error
+        suppress_errors:  true
 
     config:
         path:        '%kernel.root_dir%/config/webpack.config.js'
-        parameters:  []   # additional parameters passed to webpack config file
-                          # see the default symfony.webpack.config.js how they are used:
-                          # - outputPath is an absolute path to the publicly available assets
-                          #   usually it is the "web" directory
-                          #   by default it's pointed to "%kernel.root_dir%/.."
-                          # - publicCompiled overrides the default "/compiled/" dir
-                          # - the devServerHost can override the default localhost:8080
-                          #   with an IP of the VM (where the app is actually running)
+        parameters:  []
 
-    aliases:              # allows to set aliases inside require() in your JS files
-
-        path_in_bundle:       /Resources/assets     # this means that require('@acmeHello/a.js')
-                                                    # will include something like
-                                                    # src/Acme/Bundles/AcmeHelloBundle/Resources/assets/a.js
-                                                    # see "Aliases" for more information
-
-        additional: []            # provide any other aliases, prefix (@) is always added automatically
+    aliases:
+        path_in_bundle:       /Resources/assets
+        additional: []
 
     bin:
 
@@ -71,3 +53,40 @@ golden_planet_webpack:
         executable:
             - node_modules/.bin/webpack-dashboard
 ```
+
+enabled_bundles
+---------------
+Analyses twig templates inside given bundles to find entry points
+Leave empty to parse twig templates in all bundles (including vendor)
+
+`twig.suppress_errors`
+--------------------
+Whether files not found or twig parse errors should be ignored
+- defaults to `true` in dev environment
+- defaults to `ignore_unkwowns` in prod - this option ignores unknown functions etc., but fails on syntax errors
+
+Set this to `false` to always fail on any twig error
+
+`config`
+------
+Additional parameters passed to webpack config file.
+See the default `webpack.symfony.config.js` how they are used:
+- outputPath is an absolute path to the publicly available assets. Usually it is the `web/` directory. By default it's pointed to `%kernel.root_dir%/..`
+- publicCompiled overrides the default `/compiled/` dir
+- the devServerHost can override the default `localhost:8080` with an IP of the VM (where the app is actually running)
+
+`aliases`
+--------
+This setting allows to set aliases inside require() in your JS files
+
+`aliases.path_in_bundle`
+-----------------------
+This means that `require('@acmeHello/a.js')` will include something like
+```
+src/Acme/Bundles/AcmeHelloBundle/Resources/assets/a.js
+```
+See [`aliases`](aliases) section for more information
+
+`aliases.additional`
+-----------------------
+Provide any other aliases, prefix (@) is always added automatically
