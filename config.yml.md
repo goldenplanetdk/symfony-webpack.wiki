@@ -22,11 +22,13 @@ golden_planet_webpack:
 
     bin:
         working_directory: '%dir.repo%' 
+
         webpack:
             executable:
                 - node
                 - node_modules/webpack/bin/webpack.js
             arguments: []
+
         dev_server:
             executable:
                 - node
@@ -35,6 +37,7 @@ golden_planet_webpack:
                 - --hot
                 - --history-api-fallback
                 - --inline
+
         disable_tty: false
 
     dashboard:
